@@ -1,0 +1,63 @@
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#b0acac;
+    font-family: Arial;
+}
+
+#form{
+    width:320px;
+    background:#dddddd;
+    padding:20px;
+    height: 300px;
+    width: 500px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+#login-page{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+h3{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.inp{
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+.inp:focus{
+    outline:none;
+    border-color:#667eea;
+}
+
+.error{
+    border-color:red;
+}
+
+.para{
+    color:red;
+    font-size:12px;
+    margin:0;
+}
+
+.btn-login{
+    padding:10px;
+    border:none;
+    background:#667eea;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.btn-login:hover{
+    background:#5a67d8;
+}
